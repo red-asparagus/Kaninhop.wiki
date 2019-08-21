@@ -64,5 +64,3 @@ public class JCRRepoDataImportTest {
     }
 }
 ```
-
-P.S. 
