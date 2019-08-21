@@ -39,6 +39,8 @@ public class JCRRepoDataImportTest {
 
     private JCRRepoDataImport dataImport = new JCRRepoDataImport();
 
+    private static InMemoryJcrRepository repository;
+
     @BeforeClass
     public static void beforeClass() throws RepositoryException, IOException, URISyntaxException {
         AbstractParser parser = new SimpleXmlParser("/data.xml");
